@@ -6,74 +6,67 @@ export default function Testimonials() {
   return (
     <section className="pt-8 pb-16 lg:pt-10 lg:pb-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Hanging Envelope-Style Educational Leadership Message */}
-        <div className="relative pt-14 max-w-5xl mx-auto mb-20">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 flex flex-col items-center pointer-events-none z-20">
-            <div className="w-4 h-4 rounded-full bg-[#171717] ring-4 ring-[#F28C28]/30 shadow-md" />
-            <svg
-              width="260"
-              height="56"
-              viewBox="0 0 260 56"
-              fill="none"
-              className="-mt-1"
-              aria-hidden="true"
-            >
-              <line
-                x1="130"
-                y1="0"
-                x2="18"
-                y2="56"
-                stroke="#C9A27E"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-              />
-              <line
-                x1="130"
-                y1="0"
-                x2="242"
-                y2="56"
-                stroke="#C9A27E"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-              />
-            </svg>
-          </div>
+        {/* Arch-Framed Chairman's Desk Message */}
+        <div className="relative bg-[#FFF7EE] rounded-3xl overflow-hidden mb-20 border border-[#F28C28]/20">
+          {/* Left Orange Accent Band */}
+          <div
+            aria-hidden="true"
+            className="hidden lg:block absolute inset-y-0 left-0 w-1/4 bg-[#F28C28]"
+          />
 
-          <div className="relative bg-[#FFFDF9] rounded-3xl border border-[#F28C28]/25 shadow-[0_26px_65px_rgba(23,23,23,0.12)] overflow-hidden transition-transform duration-500 hover:-translate-y-1">
-            <div className="h-2 w-full bg-gradient-to-r from-[#F28C28] via-[#F7B267] to-[#F28C28]" />
-            <div className="hidden sm:flex items-center justify-center absolute top-6 right-8 w-12 h-12 rounded-full bg-[#F28C28]/12 border border-[#F28C28]/30 text-[#F28C28]">
-              <Quote className="w-5 h-5" />
-            </div>
-
-            <div className="p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-              <div className="lg:col-span-5">
-                <div className="rounded-2xl overflow-hidden border-4 border-white shadow-[0_14px_35px_rgba(0,0,0,0.1)] aspect-[4/3] lg:aspect-[4/4]">
+          <div className="relative z-10 p-6 sm:p-10 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            {/* Left Arch Portrait + Nameplate */}
+            <div className="lg:col-span-5 flex flex-col items-center">
+              <div className="relative w-full max-w-sm">
+                <div className="rounded-t-full overflow-hidden border-[5px] border-white shadow-[0_20px_50px_rgba(0,0,0,0.12)] aspect-[4/4.5] bg-white">
                   <img
                     src={LEADERSHIP_MESSAGE.image}
                     alt={LEADERSHIP_MESSAGE.name}
                     className="w-full h-full object-cover object-top"
                   />
                 </div>
-              </div>
-
-              <div className="lg:col-span-7">
-                <span className="inline-block text-[11px] font-bold uppercase tracking-[0.2em] text-[#F28C28] bg-[#FFF3E6] px-3.5 py-1 rounded-full mb-4">
-                  {LEADERSHIP_MESSAGE.eyebrow}
-                </span>
-                <blockquote className="text-lg sm:text-2xl font-semibold leading-relaxed text-[#171717] mb-4">
-                  “{LEADERSHIP_MESSAGE.quote}”
-                </blockquote>
-                <p className="text-sm sm:text-base text-[#777777] leading-relaxed mb-7">
-                  {LEADERSHIP_MESSAGE.subtext}
-                </p>
-                <div className="pt-5 border-t border-black/10">
-                  <div className="text-lg font-extrabold text-[#171717]">
+                <div className="relative -mt-8 mx-4 bg-[#171717] text-white text-center py-3.5 px-5 rounded-xl shadow-lg">
+                  <div className="text-base sm:text-lg font-extrabold">
                     {LEADERSHIP_MESSAGE.name}
                   </div>
-                  <div className="text-sm text-[#D97719] font-semibold mt-0.5">
-                    {LEADERSHIP_MESSAGE.role}
+                  <div className="text-xs text-[#F28C28] font-semibold">
+                    Chairman &amp; Managing Director
                   </div>
                 </div>
+              </div>
+            </div>
+
+            {/* Right Quote & Pills */}
+            <div className="lg:col-span-7 relative">
+              <Quote
+                aria-hidden="true"
+                className="hidden sm:block absolute -top-2 right-0 w-14 h-14 text-[#F28C28]/20"
+              />
+              <div className="flex items-center gap-3 text-xs font-extrabold uppercase tracking-[0.18em] text-[#D97719] mb-4">
+                <span className="w-6 h-0.5 bg-[#F28C28]" />
+                <span>{LEADERSHIP_MESSAGE.eyebrow}</span>
+              </div>
+
+              <blockquote className="text-2xl sm:text-3xl font-extrabold text-[#171717] leading-snug mb-5">
+                “Education is not merely the pursuit of academic scores; it is the
+                quiet sculpting of{' '}
+                <span className="bg-[#F28C28]/25 px-1">
+                  character, compassion, and resilience.
+                </span>
+                ”
+              </blockquote>
+
+              <p className="text-sm sm:text-base text-[#777777] leading-relaxed mb-7">
+                {LEADERSHIP_MESSAGE.subtext}
+              </p>
+
+              <div className="pt-5 border-t border-[#F28C28]/20 flex flex-wrap gap-3">
+                <span className="px-4 py-1.5 rounded-full border border-[#F28C28] text-xs font-bold text-[#171717] bg-white">
+                  Vani Vidyalaya
+                </span>
+                <span className="px-4 py-1.5 rounded-full border border-[#F28C28] text-xs font-bold text-[#171717] bg-white">
+                  Meenakshi Group of Institutions
+                </span>
               </div>
             </div>
           </div>

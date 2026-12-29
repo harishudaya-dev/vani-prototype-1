@@ -58,7 +58,7 @@ export default function FloatingSideActions() {
         <button
           type="button"
           onClick={() => openModal('enquiry')}
-          className="bg-[#171717] hover:bg-[#2a2a2a] text-white text-[10px] sm:text-xs font-bold tracking-wider uppercase px-2 py-3 sm:px-3 sm:py-4 rounded-l-xl shadow-[0_8px_24px_rgba(0,0,0,0.3)] border border-white/10 transition-all flex items-center gap-1.5 sm:gap-2 [writing-mode:vertical-rl] rotate-180"
+          className="bg-[#FFF3E6] hover:bg-[#FFE5C8] text-[#171717] text-[10px] sm:text-xs font-bold tracking-wider uppercase px-2 py-3 sm:px-3 sm:py-4 rounded-l-xl shadow-[0_8px_24px_rgba(242,140,40,0.22)] border border-[#F28C28]/40 transition-all flex items-center gap-1.5 sm:gap-2 [writing-mode:vertical-rl] rotate-180"
         >
           <MessageSquare className="w-3.5 h-3.5 sm:w-4 sm:h-4 rotate-90 text-[#F28C28]" />
           <span>Enquiry Now</span>

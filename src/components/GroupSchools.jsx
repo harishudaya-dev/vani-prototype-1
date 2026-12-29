@@ -1,5 +1,5 @@
 import React from 'react';
-import mgiMainLogo from '../assets/mgi-main-logo.png';
+import mgiMainLogo from '../assets/mgi-main-logo.webp';
 import logoAmahss from '../../img/amahss.png';
 import logoMamhss from '../../img/mamhss.png';
 import logoAmaps from '../../img/amaps.png';
@@ -43,13 +43,13 @@ export default function GroupSchools() {
 
         {/* Main Parent / Founder Institution Logo */}
         <div className="flex flex-col items-center mb-10">
-          <div className="bg-[#171717] rounded-3xl px-8 py-6 sm:px-12 sm:py-8 shadow-[0_20px_50px_rgba(23,23,23,0.16)] border border-black/10 flex flex-col items-center text-center max-w-md w-full">
+          <div className="bg-gradient-to-br from-[#FFF3E6] to-[#FFE5C8] rounded-3xl px-8 py-6 sm:px-12 sm:py-8 shadow-[0_16px_40px_rgba(242,140,40,0.12)] border border-[#F28C28]/25 flex flex-col items-center text-center max-w-md w-full">
             <img
               src={mgiMainLogo}
               alt="Meenakshi Group of Institutions"
               className="h-20 sm:h-24 w-auto object-contain mb-3"
             />
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#F28C28]">
+            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#D97719]">
               Parent &amp; Founding Trust
             </span>
           </div>

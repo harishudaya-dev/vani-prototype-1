@@ -1,16 +1,26 @@
 import React from 'react';
+import { Lightbulb, Trophy, Home } from 'lucide-react';
 import { STUDENT_LIFE_ASSETS } from '../data/schoolData';
 
 const PILLARS = [
   {
+    icon: Lightbulb,
+    color: 'text-[#FDE047]',
+    stroke: '#FDE047',
     title: 'Activity-Based Learning',
     sub: 'Learn Beyond Classrooms',
   },
   {
+    icon: Trophy,
+    color: 'text-[#93C5FD]',
+    stroke: '#93C5FD',
     title: 'Holistic Development',
     sub: 'Excel in Every Arena',
   },
   {
+    icon: Home,
+    color: 'text-[#FCA5A5]',
+    stroke: '#FCA5A5',
     title: 'Safe & Inclusive Campus',
     sub: 'A Home Away From Home',
   },
@@ -76,16 +86,46 @@ export default function StudentLife() {
         </div>
       </div>
 
-      {/* Bottom Orange Strip */}
-      <div className="bg-[#F28C28] text-[#171717]">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-0 md:divide-x md:divide-[#171717]/25">
-            {PILLARS.map((item) => (
-              <div key={item.title} className="md:px-8 first:md:pl-0 last:md:pr-0">
-                <h3 className="text-lg sm:text-xl font-extrabold">{item.title}</h3>
-                <p className="text-sm text-[#171717]/80 mt-0.5">{item.sub}</p>
+      {/* Bottom Classroom Chalkboard Strip */}
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+        <div className="relative bg-[#1B4332] text-[#F8F9FA] border-[10px] border-[#9C6234] rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.18)] px-6 sm:px-10 py-10">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0 md:divide-x md:divide-dashed md:divide-white/25">
+            {PILLARS.map(({ icon: Icon, color, stroke, title, sub }) => (
+              <div
+                key={title}
+                className="md:px-8 flex flex-col items-center text-center"
+              >
+                <Icon className={`w-10 h-10 mb-3 ${color}`} strokeWidth={1.75} />
+                <h3 className="text-xl sm:text-2xl font-bold tracking-wide">
+                  {title}
+                </h3>
+                <svg
+                  width="140"
+                  height="10"
+                  viewBox="0 0 140 10"
+                  fill="none"
+                  className="my-2"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2 5 Q 35 1, 70 5 T 138 5"
+                    stroke={stroke}
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                  />
+                </svg>
+                <p className="text-sm text-white/85">{sub}</p>
               </div>
             ))}
+          </div>
+
+          {/* Chalk Sticks on Bottom Ledge */}
+          <div
+            aria-hidden="true"
+            className="hidden sm:flex items-center gap-2 absolute bottom-1.5 right-6"
+          >
+            <span className="w-8 h-2 rounded-sm bg-[#FDE047]" />
+            <span className="w-10 h-2 rounded-sm bg-white" />
           </div>
         </div>
       </div>

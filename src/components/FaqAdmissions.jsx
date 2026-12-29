@@ -45,30 +45,30 @@ export default function FaqAdmissions() {
     <section id="admissions" className="py-16 lg:py-24 bg-[#FFF7EE]">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          {/* Left: Dark Chat-Style FAQ Card */}
-          <div className="lg:col-span-6 bg-[#171717] text-white rounded-3xl p-7 sm:p-10 flex flex-col justify-between">
+          {/* Left: Mild Soft Orange Gradient Chat-Style FAQ Card */}
+          <div className="lg:col-span-6 bg-gradient-to-br from-[#FFF3E6] via-[#FFE5C8] to-[#FFD5A8] text-[#171717] rounded-3xl p-7 sm:p-10 flex flex-col justify-between border border-[#F28C28]/25">
             <div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold mb-7">
+              <h2 className="text-2xl sm:text-3xl font-extrabold mb-7 text-[#171717]">
                 Frequently Asked Questions
               </h2>
 
               {/* Active Question Bubble (Right) */}
               <div className="flex justify-end mb-4">
-                <div className="bg-[#F28C28] text-[#171717] font-bold text-sm sm:text-base px-5 py-3.5 rounded-2xl rounded-br-sm max-w-md">
+                <div className="bg-[#F28C28] text-white font-bold text-sm sm:text-base px-5 py-3.5 rounded-2xl rounded-br-sm max-w-md shadow-sm">
                   {activeFaq.q}
                 </div>
               </div>
 
               {/* Active Answer Bubble (Left) */}
               <div className="flex justify-start mb-8">
-                <div className="bg-white text-[#171717] text-sm leading-relaxed px-5 py-4 rounded-2xl rounded-bl-sm max-w-md">
+                <div className="bg-white text-[#171717] text-sm leading-relaxed px-5 py-4 rounded-2xl rounded-bl-sm max-w-md shadow-sm">
                   {activeFaq.a}
                 </div>
               </div>
             </div>
 
             <div>
-              <div className="text-xs text-white/60 mb-3">
+              <div className="text-xs text-[#171717]/70 font-semibold mb-3">
                 Ask us another question
               </div>
               <div className="space-y-2.5">
@@ -77,7 +77,7 @@ export default function FaqAdmissions() {
                     key={faq.q}
                     type="button"
                     onClick={() => setActiveIdx(faq.idx)}
-                    className="w-full text-left px-5 py-3 rounded-full border border-[#F28C28]/70 hover:bg-[#F28C28] hover:text-[#171717] text-xs sm:text-sm font-medium text-white transition-colors"
+                    className="w-full text-left px-5 py-3 rounded-full border border-[#F28C28] bg-white/60 hover:bg-[#F28C28] hover:text-white text-xs sm:text-sm font-semibold text-[#171717] transition-colors"
                   >
                     {faq.q}
                   </button>

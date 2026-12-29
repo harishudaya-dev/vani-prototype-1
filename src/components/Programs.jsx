@@ -5,7 +5,7 @@ import { PROGRAMS } from '../data/schoolData';
 const SPINE_STYLES = [
   { bg: 'bg-[#FFF3E6]', text: 'text-[#171717]', line: 'border-[#171717]/40', height: 'lg:h-[340px]' },
   { bg: 'bg-[#F28C28]', text: 'text-[#171717]', line: 'border-[#171717]/40', height: 'lg:h-[325px]' },
-  { bg: 'bg-[#171717]', text: 'text-white', line: 'border-white/40', height: 'lg:h-[355px]' },
+  { bg: 'bg-[#D97719]', text: 'text-white', line: 'border-white/40', height: 'lg:h-[355px]' },
   { bg: 'bg-[#B8571C]', text: 'text-white', line: 'border-white/40', height: 'lg:h-[310px]' },
 ];
 

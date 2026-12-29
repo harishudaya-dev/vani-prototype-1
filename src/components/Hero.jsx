@@ -49,7 +49,7 @@ export default function Hero() {
         className="absolute inset-0 w-full h-full object-cover object-center"
       />
 
-      {/* Balanced Editorial Scrim */}
+      {/* Balanced Dark Editorial Scrim */}
       <div className="absolute inset-0 bg-gradient-to-r from-[#171717]/90 via-[#171717]/65 to-[#171717]/30" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/60 via-transparent to-transparent" />
 
