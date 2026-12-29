@@ -1,0 +1,3 @@
+module.exports=[29375,a=>{"use strict";let b=(0,a.i(89796).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/vani-next/src/app/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/vani-next/src/app/page.tsx","default");a.s(["default",0,b])},68017,a=>{"use strict";var b=a.i(29375);a.n(b)},24706,function(a){a.n(a.i(68017))}];
+
+//# sourceMappingURL=vani-next_src_app_page_tsx_07w0l05i-131w._.js.map

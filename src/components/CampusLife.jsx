@@ -1,18 +1,16 @@
 import React, { useState } from 'react';
-import { ArrowUpRight } from 'lucide-react';
 import { CAMPUS_FACILITIES } from '../data/schoolData';
 
 export default function CampusLife() {
   const [activeIdx, setActiveIdx] = useState(0);
   const current = CAMPUS_FACILITIES[activeIdx];
+  const leftItems = CAMPUS_FACILITIES.slice(0, 3);
+  const rightItems = CAMPUS_FACILITIES.slice(3, 6);
 
   return (
-    <section id="campus-life" className="py-12 lg:py-16 bg-white">
+    <section id="campus-life" className="py-16 lg:py-20 bg-[#FFF7EE]">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="inline-block text-xs font-bold uppercase tracking-[0.2em] text-[#F28C28] mb-2">
-            Infrastructure &amp; Facilities
-          </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#171717]">
             Campus Life
           </h2>
@@ -22,76 +20,89 @@ export default function CampusLife() {
           </p>
         </div>
 
-        {/* Editorial Split Index (No Cards) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          {/* Left: Interactive Hairline List */}
-          <div className="lg:col-span-5 divide-y divide-black/10 border-y border-black/10">
-            {CAMPUS_FACILITIES.map((facility, idx) => {
+        {/* 3-Column Symmetric Layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          {/* Left 3 Items (01 - 03) */}
+          <div className="lg:col-span-3 space-y-4">
+            {leftItems.map((item, i) => {
+              const idx = i;
               const isActive = idx === activeIdx;
               return (
-                <button
-                  key={facility.title}
-                  type="button"
-                  onMouseEnter={() => setActiveIdx(idx)}
-                  onClick={() => setActiveIdx(idx)}
-                  className="w-full py-4 sm:py-5 flex items-center justify-between gap-4 text-left group transition-colors"
-                >
-                  <div className="flex items-baseline gap-4">
-                    <span
-                      className={`text-xs font-bold tracking-widest transition-colors ${
-                        isActive ? 'text-[#F28C28]' : 'text-[#777777]/60'
+                <div key={item.title} className="relative flex items-center">
+                  <button
+                    type="button"
+                    onClick={() => setActiveIdx(idx)}
+                    onMouseEnter={() => setActiveIdx(idx)}
+                    className={`w-full text-left p-5 rounded-2xl border transition-all duration-200 ${
+                      isActive
+                        ? 'bg-[#F28C28] text-white border-[#F28C28] shadow-md'
+                        : 'bg-white text-[#171717] border-[#F28C28]/60 hover:border-[#F28C28]'
+                    }`}
+                  >
+                    <div
+                      className={`text-lg font-extrabold mb-1 ${
+                        isActive ? 'text-white' : 'text-[#F28C28]'
                       }`}
                     >
                       0{idx + 1}
-                    </span>
-                    <div>
-                      <h3
-                        className={`text-lg sm:text-xl font-bold transition-colors ${
-                          isActive
-                            ? 'text-[#F28C28]'
-                            : 'text-[#171717] group-hover:text-[#F28C28]'
-                        }`}
-                      >
-                        {facility.title}
-                      </h3>
-                      <p className="text-xs sm:text-sm text-[#777777] mt-0.5 line-clamp-1">
-                        {facility.description}
-                      </p>
                     </div>
-                  </div>
-                  <ArrowUpRight
-                    className={`w-5 h-5 shrink-0 transition-all duration-300 ${
-                      isActive
-                        ? 'text-[#F28C28] translate-x-0.5 -translate-y-0.5'
-                        : 'text-[#777777]/40 group-hover:text-[#F28C28]'
-                    }`}
-                  />
-                </button>
+                    <div className="text-sm font-extrabold leading-snug">
+                      {item.title}
+                    </div>
+                  </button>
+                  <span className="hidden lg:block w-6 h-0.5 bg-[#F28C28] shrink-0" />
+                </div>
               );
             })}
           </div>
 
-          {/* Right: Large Editorial Photo Stage */}
-          <div className="lg:col-span-7">
-            <div className="relative rounded-3xl overflow-hidden aspect-[4/3] bg-[#171717] shadow-[0_24px_60px_rgba(0,0,0,0.12)]">
+          {/* Center Photo + Dark Caption Pill */}
+          <div className="lg:col-span-6 flex flex-col items-center">
+            <div className="w-full rounded-3xl overflow-hidden aspect-[4/3] bg-[#171717] shadow-[0_20px_50px_rgba(0,0,0,0.12)]">
               <img
                 src={current.image}
                 alt={current.title}
-                className="w-full h-full object-cover transition-all duration-500"
+                className="w-full h-full object-cover transition-all duration-300"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/85 via-[#171717]/20 to-transparent" />
-              <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white">
-                <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#F28C28] bg-white/10 backdrop-blur-md px-3 py-1 rounded-full mb-2.5">
-                  {current.category}
-                </span>
-                <h3 className="text-2xl sm:text-3xl font-extrabold">
-                  {current.title}
-                </h3>
-                <p className="text-sm sm:text-base text-white/80 mt-1.5 max-w-xl">
-                  {current.description}
-                </p>
-              </div>
             </div>
+
+            <div className="mt-5 bg-[#171717] text-white text-xs sm:text-sm font-medium px-6 py-3.5 rounded-2xl text-center max-w-lg w-full shadow-md">
+              {current.description}
+            </div>
+          </div>
+
+          {/* Right 3 Items (04 - 06) */}
+          <div className="lg:col-span-3 space-y-4">
+            {rightItems.map((item, i) => {
+              const idx = i + 3;
+              const isActive = idx === activeIdx;
+              return (
+                <div key={item.title} className="relative flex items-center">
+                  <span className="hidden lg:block w-6 h-0.5 bg-[#F28C28] shrink-0" />
+                  <button
+                    type="button"
+                    onClick={() => setActiveIdx(idx)}
+                    onMouseEnter={() => setActiveIdx(idx)}
+                    className={`w-full text-left p-5 rounded-2xl border transition-all duration-200 ${
+                      isActive
+                        ? 'bg-[#F28C28] text-white border-[#F28C28] shadow-md'
+                        : 'bg-white text-[#171717] border-[#F28C28]/60 hover:border-[#F28C28]'
+                    }`}
+                  >
+                    <div
+                      className={`text-lg font-extrabold mb-1 ${
+                        isActive ? 'text-white' : 'text-[#F28C28]'
+                      }`}
+                    >
+                      0{idx + 1}
+                    </div>
+                    <div className="text-sm font-extrabold leading-snug">
+                      {item.title}
+                    </div>
+                  </button>
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>

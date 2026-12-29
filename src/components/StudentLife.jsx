@@ -1,20 +1,16 @@
 import React from 'react';
-import { BookOpen, Trophy, ShieldCheck, GraduationCap, ArrowRight } from 'lucide-react';
 import { STUDENT_LIFE_ASSETS } from '../data/schoolData';
 
 const PILLARS = [
   {
-    icon: BookOpen,
     title: 'Activity-Based Learning',
     sub: 'Learn Beyond Classrooms',
   },
   {
-    icon: Trophy,
     title: 'Holistic Development',
     sub: 'Excel in Every Arena',
   },
   {
-    icon: ShieldCheck,
     title: 'Safe & Inclusive Campus',
     sub: 'A Home Away From Home',
   },
@@ -22,91 +18,74 @@ const PILLARS = [
 
 export default function StudentLife() {
   return (
-    <section
-      id="student-life"
-      className="relative py-20 lg:py-28 bg-gradient-to-br from-[#FFF9F3] via-white to-[#F5F6F8] overflow-hidden"
-    >
-      {/* Subtle decorative accents */}
-      <div className="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-[#F28C28]/10 blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-[#171717]/[0.03] blur-3xl pointer-events-none" />
-
-      <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-center">
-          {/* Left: Layered Tilted Photo Collage */}
-          <div className="lg:col-span-6 relative py-6">
-            {/* Floating Motto Ribbon */}
-            <div className="inline-flex items-center gap-2 bg-[#171717] text-white text-xs font-bold tracking-wider uppercase px-4 py-2 rounded-full shadow-lg mb-5 lg:absolute lg:-top-2 lg:left-4 lg:z-20">
-              <span className="w-2 h-2 rounded-full bg-[#F28C28]" />
-              Together Towards a Brighter Future
+    <section id="student-life" className="bg-white text-[#171717]">
+      {/* Top Split Editorial Block */}
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          {/* Left Copy */}
+          <div className="lg:col-span-5 flex flex-col justify-center">
+            <h2 className="text-4xl sm:text-5xl xl:text-[54px] font-extrabold leading-[1.06] mb-6 text-[#171717]">
+              Nurturing Curious, Compassionate &amp;{' '}
+              <span className="text-[#F28C28]">Future-Ready Learners</span>
+            </h2>
+            <p className="text-sm sm:text-base text-[#777777] leading-relaxed mb-8 max-w-md">
+              At Vani Vidyalaya, every school day blends rigorous CBSE academics
+              with creative exploration, ethical grounding, and vibrant campus
+              camaraderie. Students are encouraged to question, collaborate, and
+              lead with confidence.
+            </p>
+            <div>
+              <a
+                href="#programs"
+                className="inline-block bg-[#F28C28] hover:bg-[#171717] text-white text-sm font-extrabold px-7 py-3.5 transition-colors"
+              >
+                Explore More
+              </a>
             </div>
+          </div>
 
-            {/* Main Tilted Frame */}
-            <div className="reveal-image relative rounded-3xl overflow-hidden border-[6px] border-white shadow-[0_28px_65px_rgba(0,0,0,0.14)] aspect-[4/3] lg:rotate-[-2deg] transition-transform duration-500 hover:rotate-0">
+          {/* Right Collage: 1 Large Top Photo + 2 Bottom Blocks */}
+          <div className="lg:col-span-7 flex flex-col gap-4">
+            <div className="aspect-[16/9] overflow-hidden bg-[#222222]">
               <img
                 src={STUDENT_LIFE_ASSETS.mainImage}
-                alt="Vani Vidyalaya Students"
+                alt="Vani Vidyalaya students"
                 className="w-full h-full object-cover"
               />
             </div>
 
-            {/* Overlapping Secondary Tilted Card */}
-            <div className="hidden sm:block absolute -bottom-4 right-2 lg:-right-4 w-52 lg:w-60 rounded-2xl overflow-hidden border-[5px] border-white shadow-[0_22px_50px_rgba(0,0,0,0.18)] lg:rotate-[3deg] transition-transform duration-500 hover:rotate-0 z-20">
-              <img
-                src={STUDENT_LIFE_ASSETS.secondaryImage}
-                alt="Campus Learning"
-                className="w-full h-36 lg:h-40 object-cover"
-              />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="aspect-[16/10] overflow-hidden bg-[#222222]">
+                <img
+                  src={STUDENT_LIFE_ASSETS.secondaryImage}
+                  alt="Campus activities at Vani Vidyalaya"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              <div className="bg-[#FFF8F0] text-[#171717] p-6 sm:p-8 flex flex-col justify-center">
+                <span className="text-4xl font-extrabold text-[#F28C28] leading-none mb-3">
+                  “
+                </span>
+                <p className="text-xl sm:text-2xl font-extrabold leading-snug">
+                  Together towards a brighter future
+                </p>
+              </div>
             </div>
           </div>
+        </div>
+      </div>
 
-          {/* Right: Editorial Content + 3 Pillar Cards */}
-          <div className="lg:col-span-6">
-            <div className="flex items-center gap-4 mb-5">
-              <span className="inline-flex items-center gap-2 bg-[#171717] text-white text-xs font-bold uppercase tracking-[0.16em] px-4 py-2 rounded-full">
-                <GraduationCap className="w-4 h-4 text-[#F28C28]" />
-                Discover Student Life
-              </span>
-              <span className="hidden sm:block h-px flex-1 bg-black/10" />
-            </div>
-
-            <h2 className="reveal-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#171717] leading-[1.12] mb-5">
-              Nurturing Curious, Compassionate &amp;{' '}
-              <span className="text-[#F28C28]">Future-Ready Learners</span>
-            </h2>
-
-            <p className="text-[#777777] text-base sm:text-lg leading-relaxed mb-8">
-              At Vani Vidyalaya, every school day blends rigorous CBSE academics with
-              creative exploration, ethical grounding, and vibrant campus camaraderie.
-              Students are encouraged to question, collaborate, and lead with confidence.
-            </p>
-
-            {/* 3-Column Pillar Cards */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-9">
-              {PILLARS.map(({ icon: Icon, title, sub }) => (
-                <div
-                  key={title}
-                  className="bg-white rounded-2xl p-5 border border-black/5 shadow-[0_10px_28px_rgba(0,0,0,0.04)] hover:-translate-y-1 transition-transform duration-300 text-center sm:text-left"
-                >
-                  <div className="w-11 h-11 rounded-xl bg-[#F28C28]/12 text-[#F28C28] flex items-center justify-center mx-auto sm:mx-0 mb-3.5">
-                    <Icon className="w-5 h-5" />
-                  </div>
-                  <div className="text-sm font-extrabold text-[#171717] leading-snug">
-                    {title}
-                  </div>
-                  <div className="text-xs text-[#777777] mt-1">{sub}</div>
-                </div>
-              ))}
-            </div>
-
-            <a
-              href="#campus-life"
-              className="inline-flex items-center gap-3 bg-[#171717] hover:bg-[#F28C28] text-white font-semibold px-7 py-3.5 rounded-full transition-colors duration-300 shadow-[0_12px_28px_rgba(23,23,23,0.18)]"
-            >
-              <span>Explore More</span>
-              <span className="w-6 h-6 rounded-full bg-white/15 flex items-center justify-center">
-                <ArrowRight className="w-3.5 h-3.5" />
-              </span>
-            </a>
+      {/* Bottom Orange Strip */}
+      <div className="bg-[#F28C28] text-[#171717]">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-0 md:divide-x md:divide-[#171717]/25">
+            {PILLARS.map((item) => (
+              <div key={item.title} className="md:px-8 first:md:pl-0 last:md:pr-0">
+                <h3 className="text-lg sm:text-xl font-extrabold">{item.title}</h3>
+                <p className="text-sm text-[#171717]/80 mt-0.5">{item.sub}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

@@ -1,0 +1,3 @@
+module.exports=[1487,a=>{"use strict";var b=a.i(77376);a.n(b)},89796,(a,b,c)=>{"use strict";b.exports=a.r(21182).vendored["react-rsc"].ReactServerDOMTurbopackServer},77376,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(89796);a.n(d("[project]/vani-next/node_modules/next/dist/client/components/builtin/global-error.js"))},13763,function(a){a.n(a.i(1487))}];
+
+//# sourceMappingURL=1zqz_next_dist_0114n45pnrvqr._.js.map

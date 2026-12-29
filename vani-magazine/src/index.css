@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-peacock: #0F4C5C;
+  --color-paper: #FBFCFA;
+  --color-turmeric: #F2B705;
+  --color-kumkum: #B3254A;
+  --color-leaf: #3F7D4E;
+  --color-ink: #17252A;
+  --font-heading: 'Baloo Thambi 2', system-ui, sans-serif;
+  --font-body: 'Mukta Malar', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #FBFCFA;
+    color: #17252A;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
