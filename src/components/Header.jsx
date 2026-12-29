@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Phone, Mail, Menu, X, ChevronDown, ArrowUpRight } from 'lucide-react';
 import { BRAND, NAV_ITEMS } from '../data/schoolData';
+import mgiNavLogo from '../assets/mgi-nav-logo.webp';
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -17,28 +18,32 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
       {/* Top Info Bar */}
       <div
-        className={`bg-[#171717] text-white/85 text-xs transition-all duration-300 overflow-hidden ${
+        className={`bg-gradient-to-r from-[#FFF3E6] to-[#FFE5C8] text-[#171717] border-b border-[#F28C28]/20 text-xs transition-all duration-300 overflow-hidden ${
           scrolled ? 'max-h-0 opacity-0' : 'max-h-12 opacity-100 py-2'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-5">
-            <a
-              href="tel:+914423661117"
-              className="flex items-center gap-1.5 hover:text-[#F28C28] transition-colors"
-            >
-              <Phone className="w-3.5 h-3.5 text-[#F28C28]" />
-              <span>{BRAND.phone}</span>
-            </a>
-            <a
-              href={`mailto:${BRAND.email}`}
-              className="hidden sm:flex items-center gap-1.5 hover:text-[#F28C28] transition-colors"
-            >
-              <Mail className="w-3.5 h-3.5 text-[#F28C28]" />
-              <span>{BRAND.email}</span>
-            </a>
-          </div>
-          <div className="hidden md:block text-white/65 font-medium">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-1">
+          <a
+            href="tel:+914423661117"
+            className="flex items-center gap-1.5 hover:text-[#D97719] font-semibold transition-colors"
+          >
+            <Phone className="w-3.5 h-3.5 text-[#F28C28]" />
+            <span>{BRAND.phone}</span>
+          </a>
+
+          <span className="hidden sm:inline-block h-3.5 w-px bg-[#171717]/25" aria-hidden="true" />
+
+          <a
+            href={`mailto:${BRAND.email}`}
+            className="hidden sm:flex items-center gap-1.5 hover:text-[#D97719] font-semibold transition-colors"
+          >
+            <Mail className="w-3.5 h-3.5 text-[#F28C28]" />
+            <span>{BRAND.email}</span>
+          </a>
+
+          <span className="hidden md:inline-block h-3.5 w-px bg-[#171717]/25" aria-hidden="true" />
+
+          <div className="hidden md:block text-[#171717]/80 font-semibold">
             {BRAND.affiliation}
           </div>
         </div>
@@ -53,12 +58,12 @@ export default function Header() {
         }`}
       >
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
-          {/* Logo */}
+          {/* Left: Vani Vidyalaya Logo */}
           <a href="#hero" className="flex items-center group shrink-0">
             <img
               src={BRAND.logoMain}
               alt={BRAND.name}
-              className="h-14 sm:h-16 lg:h-[72px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+              className="h-14 sm:h-16 lg:h-[68px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
             />
           </a>
 
@@ -98,14 +103,14 @@ export default function Header() {
             ))}
           </div>
 
-          {/* CTA & Mobile Toggle */}
+          {/* Right: Meenakshi Group Logo & Mobile Toggle */}
           <div className="flex items-center gap-3 shrink-0">
-            <a
-              href="#admissions"
-              className="hidden sm:inline-flex items-center gap-2 bg-[#F28C28] hover:bg-[#D97719] text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-all duration-300 shadow-[0_6px_20px_rgba(242,140,40,0.28)] hover:shadow-[0_8px_24px_rgba(242,140,40,0.38)] whitespace-nowrap"
-            >
-              <span>Admissions 2027–28</span>
-              <ArrowUpRight className="w-4 h-4" />
+            <a href="#group-schools" className="hidden lg:block shrink-0">
+              <img
+                src={mgiNavLogo}
+                alt="Meenakshi Group of Institutions"
+                className="h-16 xl:h-[74px] w-auto object-contain"
+              />
             </a>
 
             <button

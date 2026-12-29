@@ -52,7 +52,7 @@ export default function Gallery() {
   const [lightboxImg, setLightboxImg] = useState(null);
 
   return (
-    <section id="gallery" className="py-16 lg:py-24 bg-white">
+    <section id="gallery" className="pt-10 pb-14 lg:pt-12 lg:pb-16 bg-white">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="inline-block text-xs font-bold uppercase tracking-[0.2em] text-[#F28C28] mb-2">

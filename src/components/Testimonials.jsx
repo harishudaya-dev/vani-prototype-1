@@ -25,11 +25,11 @@ export default function Testimonials() {
                     className="w-full h-full object-cover object-top"
                   />
                 </div>
-                <div className="relative -mt-8 mx-4 bg-[#171717] text-white text-center py-3.5 px-5 rounded-xl shadow-lg">
-                  <div className="text-base sm:text-lg font-extrabold">
+                <div className="relative -mt-8 mx-4 bg-[#171717] text-white text-center py-2.5 px-5 rounded-xl shadow-lg">
+                  <div className="text-base sm:text-lg font-extrabold leading-tight">
                     {LEADERSHIP_MESSAGE.name}
                   </div>
-                  <div className="text-xs text-[#F28C28] font-semibold">
+                  <div className="text-xs text-[#F28C28] font-semibold leading-tight mt-0.5">
                     Chairman &amp; Managing Director
                   </div>
                 </div>

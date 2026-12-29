@@ -111,7 +111,7 @@ export default function Hero() {
           {/* Right: Dismissible Admissions 2027-2028 Form (Visible on Refresh) */}
           {showForm && (
             <div className="lg:col-span-5">
-              <div className="relative bg-white text-[#171717] rounded-3xl p-6 sm:p-8 shadow-[0_28px_70px_rgba(0,0,0,0.4)] border border-black/5">
+              <div className="relative max-w-md lg:ml-auto bg-white text-[#171717] rounded-3xl p-6 sm:p-7 shadow-[0_28px_70px_rgba(0,0,0,0.4)] border border-black/5">
                 <button
                   type="button"
                   onClick={() => setShowForm(false)}

@@ -20,20 +20,20 @@ export default function CampusLife() {
           </p>
         </div>
 
-        {/* 3-Column Symmetric Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        {/* 3-Column Symmetric Layout (Side Boxes Aligned Top-to-Bottom with Center Image) */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Left 3 Items (01 - 03) */}
-          <div className="lg:col-span-3 space-y-4">
+          <div className="lg:col-span-3 grid grid-rows-3 gap-4">
             {leftItems.map((item, i) => {
               const idx = i;
               const isActive = idx === activeIdx;
               return (
-                <div key={item.title} className="relative flex items-center">
+                <div key={item.title} className="relative flex items-center h-full">
                   <button
                     type="button"
                     onClick={() => setActiveIdx(idx)}
                     onMouseEnter={() => setActiveIdx(idx)}
-                    className={`w-full text-left p-5 rounded-2xl border transition-all duration-200 ${
+                    className={`w-full h-full text-left p-5 rounded-2xl border transition-all duration-200 flex flex-col justify-center ${
                       isActive
                         ? 'bg-[#F28C28] text-white border-[#F28C28] shadow-md'
                         : 'bg-white text-[#171717] border-[#F28C28]/60 hover:border-[#F28C28]'
@@ -56,34 +56,30 @@ export default function CampusLife() {
             })}
           </div>
 
-          {/* Center Photo + Dark Caption Pill */}
-          <div className="lg:col-span-6 flex flex-col items-center">
-            <div className="w-full rounded-3xl overflow-hidden aspect-[4/3] bg-[#171717] shadow-[0_20px_50px_rgba(0,0,0,0.12)]">
+          {/* Center Photo */}
+          <div className="lg:col-span-6">
+            <div className="w-full h-[280px] sm:h-[340px] lg:h-[360px] rounded-3xl overflow-hidden bg-[#171717] shadow-[0_20px_50px_rgba(0,0,0,0.12)]">
               <img
                 src={current.image}
                 alt={current.title}
                 className="w-full h-full object-cover transition-all duration-300"
               />
             </div>
-
-            <div className="mt-5 bg-[#171717] text-white text-xs sm:text-sm font-medium px-6 py-3.5 rounded-2xl text-center max-w-lg w-full shadow-md">
-              {current.description}
-            </div>
           </div>
 
           {/* Right 3 Items (04 - 06) */}
-          <div className="lg:col-span-3 space-y-4">
+          <div className="lg:col-span-3 grid grid-rows-3 gap-4">
             {rightItems.map((item, i) => {
               const idx = i + 3;
               const isActive = idx === activeIdx;
               return (
-                <div key={item.title} className="relative flex items-center">
+                <div key={item.title} className="relative flex items-center h-full">
                   <span className="hidden lg:block w-6 h-0.5 bg-[#F28C28] shrink-0" />
                   <button
                     type="button"
                     onClick={() => setActiveIdx(idx)}
                     onMouseEnter={() => setActiveIdx(idx)}
-                    className={`w-full text-left p-5 rounded-2xl border transition-all duration-200 ${
+                    className={`w-full h-full text-left p-5 rounded-2xl border transition-all duration-200 flex flex-col justify-center ${
                       isActive
                         ? 'bg-[#F28C28] text-white border-[#F28C28] shadow-md'
                         : 'bg-white text-[#171717] border-[#F28C28]/60 hover:border-[#F28C28]'
@@ -103,6 +99,13 @@ export default function CampusLife() {
                 </div>
               );
             })}
+          </div>
+        </div>
+
+        {/* Dark Caption Pill Below Center Image */}
+        <div className="mt-5 flex justify-center">
+          <div className="bg-[#171717] text-white text-xs sm:text-sm font-medium px-6 py-3.5 rounded-2xl text-center max-w-lg w-full shadow-md">
+            {current.description}
           </div>
         </div>
       </div>

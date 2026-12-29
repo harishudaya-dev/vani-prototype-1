@@ -10,7 +10,7 @@ import hero3 from '../../img/bg/1.webp';
 
 // Student Life & About
 import studentLifeImg from '../../img/vani vidyalaya school students - best cbse school in chennai.webp';
-import aboutImg from '../../img/abt.webp';
+import aboutImg from '../../img/co curricular/vani vidyalaya school Bharatanatyam class - best cbse school in chennai.webp';
 
 // Programs
 import progFoundational from '../../img/course/1.webp';
@@ -76,7 +76,7 @@ import logoMgi from '../../img/mgi_logo.webp';
 export const BRAND = {
   name: 'Vani Vidyalaya',
   subtitle: 'Senior Secondary & Junior College',
-  affiliation: 'Affiliated to CBSE, New Delhi | Affiliation No. 1930262',
+  affiliation: 'Affiliated to CBSE, New Delhi | Affiliation No. 1930186',
   logoMain,
   logoWhite,
   phone: '+91 44 2366 1117 / +91 94449 23661',
@@ -435,6 +435,14 @@ export const FAQS = [
   {
     q: 'Does the school provide transport and co-curricular facilities?',
     a: 'Yes, we operate safe GPS-enabled school buses across major Chennai routes, alongside dedicated facilities for cricket, badminton, karate, silambam, yoga, music, and dance.',
+  },
+  {
+    q: 'What are the school timings and campus location?',
+    a: 'Our campus is located at No. 12, West Mambalam / K.K. Nagar, Chennai – 600078. Office hours are Monday to Saturday, 8:30 AM to 4:00 PM.',
+  },
+  {
+    q: 'What laboratories and digital facilities are available on campus?',
+    a: 'Vani Vidyalaya features a Computer & Digital Lab, Physics, Chemistry, and Biology laboratories, and a well-stocked School Library for hands-on learning.',
   },
 ];
 

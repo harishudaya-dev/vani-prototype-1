@@ -27,11 +27,11 @@ export default function FindCampus() {
         </div>
 
         {/* Ticket-Style Contact Bar */}
-        <div className="relative rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-[0_18px_45px_rgba(0,0,0,0.08)]">
-          {/* Left Dark Info Grid */}
-          <div className="lg:col-span-9 bg-[#171717] text-white p-7 sm:p-10 grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+        <div className="relative rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-[0_18px_45px_rgba(242,140,40,0.14)] border border-[#F28C28]/25">
+          {/* Left Soft Peach Info Grid */}
+          <div className="lg:col-span-9 bg-gradient-to-br from-[#FFF3E6] to-[#FFE5C8] text-[#171717] p-7 sm:p-10 grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
             <div>
-              <div className="text-xs font-bold text-[#F28C28] mb-1">
+              <div className="text-xs font-bold text-[#D97719] mb-1">
                 Campus address
               </div>
               <div className="text-sm sm:text-base font-bold leading-snug">
@@ -40,19 +40,19 @@ export default function FindCampus() {
             </div>
 
             <div>
-              <div className="text-xs font-bold text-[#F28C28] mb-1">Phone</div>
+              <div className="text-xs font-bold text-[#D97719] mb-1">Phone</div>
               <div className="text-sm sm:text-base font-bold leading-snug">
                 {BRAND.phone}
               </div>
             </div>
 
             <div>
-              <div className="text-xs font-bold text-[#F28C28] mb-1">Email</div>
+              <div className="text-xs font-bold text-[#D97719] mb-1">Email</div>
               <div className="text-sm sm:text-base font-bold">{BRAND.email}</div>
             </div>
 
             <div>
-              <div className="text-xs font-bold text-[#F28C28] mb-1">
+              <div className="text-xs font-bold text-[#D97719] mb-1">
                 Office hours
               </div>
               <div className="text-sm sm:text-base font-bold">{BRAND.timings}</div>
@@ -60,7 +60,7 @@ export default function FindCampus() {
           </div>
 
           {/* Right Orange Ticket Stub */}
-          <div className="lg:col-span-3 bg-[#F28C28] text-[#171717] p-7 sm:p-10 flex flex-col items-center justify-center text-center relative lg:border-l-2 lg:border-dashed lg:border-[#FFF7EE]">
+          <div className="lg:col-span-3 bg-[#F28C28] text-white p-7 sm:p-10 flex flex-col items-center justify-center text-center relative lg:border-l-2 lg:border-dashed lg:border-[#FFF7EE]">
             {/* Ticket Notches */}
             <span
               aria-hidden="true"
@@ -71,14 +71,14 @@ export default function FindCampus() {
               className="hidden lg:block absolute -bottom-3 -left-3 w-6 h-6 rounded-full bg-[#FFF7EE]"
             />
 
-            <h3 className="text-2xl sm:text-3xl font-extrabold mb-4">Visit Us</h3>
+            <h3 className="text-xl sm:text-2xl font-extrabold mb-4">
+              Admissions 2027–28
+            </h3>
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Vani+Vidyalaya+Senior+Secondary+Junior+College+KK+Nagar+Chennai"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-[#171717] hover:bg-white text-white hover:text-[#171717] text-xs sm:text-sm font-bold px-6 py-3 rounded-full transition-colors"
+              href="#admissions"
+              className="inline-block bg-white hover:bg-[#FFF3E6] text-[#171717] text-xs sm:text-sm font-bold px-6 py-3 rounded-full transition-colors shadow-sm"
             >
-              Get Directions
+              Apply Now
             </a>
           </div>
         </div>

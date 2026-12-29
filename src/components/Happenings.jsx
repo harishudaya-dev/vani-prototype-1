@@ -6,7 +6,7 @@ export default function Happenings() {
   const bottomRow = [HAPPENINGS[1], HAPPENINGS[3], HAPPENINGS[5]];
 
   return (
-    <section id="happenings" className="py-16 lg:py-24 bg-[#FFFDF9] overflow-hidden">
+    <section id="happenings" className="pt-14 pb-10 lg:pt-16 lg:pb-12 bg-[#FFFDF9] overflow-hidden">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#171717]">
