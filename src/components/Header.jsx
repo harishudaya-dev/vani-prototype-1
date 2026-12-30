@@ -3,10 +3,19 @@ import { Phone, Mail, Menu, X, ChevronDown, ArrowUpRight } from 'lucide-react';
 import { BRAND, NAV_ITEMS } from '../data/schoolData';
 import mgiNavLogo from '../assets/mgi-nav-logo.webp';
 
+const STATIC_NAV_LABELS = [
+  { label: 'Home' },
+  { label: 'About Us' },
+  { label: 'Academics' },
+  { label: 'Admission' },
+  { label: 'Grievance' },
+  { label: 'Clobas', hasChevron: true },
+  { label: 'Mandatory Disclosure' },
+];
+
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [openDropdown, setOpenDropdown] = useState(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);
@@ -67,39 +76,16 @@ export default function Header() {
             />
           </a>
 
-          {/* Desktop Links */}
-          <div className="hidden lg:flex items-center gap-1 xl:gap-2">
-            {NAV_ITEMS.map((item) => (
-              <div
+          {/* Desktop Links (Plain Text Only, Non-Clickable) */}
+          <div className="hidden lg:flex items-center gap-2 xl:gap-3">
+            {STATIC_NAV_LABELS.map((item) => (
+              <span
                 key={item.label}
-                className="relative shrink-0"
-                onMouseEnter={() => item.children && setOpenDropdown(item.label)}
-                onMouseLeave={() => setOpenDropdown(null)}
+                className="px-2.5 xl:px-3 py-2 text-sm xl:text-[15px] font-bold text-[#171717] flex items-center gap-1 whitespace-nowrap select-none cursor-default"
               >
-                <a
-                  href={item.href}
-                  className="px-2.5 xl:px-3.5 py-2 text-sm xl:text-[15px] font-bold text-[#171717] hover:text-[#F28C28] transition-colors flex items-center gap-1 rounded-lg whitespace-nowrap"
-                >
-                  {item.label}
-                  {item.children && <ChevronDown className="w-3.5 h-3.5 opacity-60" />}
-                </a>
-
-                {item.children && openDropdown === item.label && (
-                  <div className="absolute left-0 top-full pt-2 w-56">
-                    <div className="bg-white rounded-xl shadow-[0_16px_40px_rgba(0,0,0,0.1)] border border-black/5 py-2">
-                      {item.children.map((sub) => (
-                        <a
-                          key={sub.label}
-                          href={sub.href}
-                          className="block px-4 py-2.5 text-sm text-[#171717]/80 hover:text-[#F28C28] hover:bg-[#F5F6F8] transition-colors"
-                        >
-                          {sub.label}
-                        </a>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
+                {item.label}
+                {item.hasChevron && <ChevronDown className="w-3.5 h-3.5 opacity-70" />}
+              </span>
             ))}
           </div>
 
@@ -127,41 +113,15 @@ export default function Header() {
         {/* Mobile Drawer */}
         {mobileOpen && (
           <div className="lg:hidden bg-white border-t border-black/5 px-4 py-4 space-y-1 max-h-[80vh] overflow-y-auto">
-            {NAV_ITEMS.map((item) => (
-              <div key={item.label}>
-                <a
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className="block px-3 py-2.5 text-base font-semibold text-[#171717] hover:text-[#F28C28] rounded-lg"
-                >
-                  {item.label}
-                </a>
-                {item.children && (
-                  <div className="pl-4 space-y-1 border-l border-black/10 ml-3">
-                    {item.children.map((sub) => (
-                      <a
-                        key={sub.label}
-                        href={sub.href}
-                        onClick={() => setMobileOpen(false)}
-                        className="block px-3 py-1.5 text-sm text-[#777777] hover:text-[#F28C28]"
-                      >
-                        {sub.label}
-                      </a>
-                    ))}
-                  </div>
-                )}
+            {STATIC_NAV_LABELS.map((item) => (
+              <div
+                key={item.label}
+                className="px-3 py-2.5 text-base font-semibold text-[#171717] flex items-center gap-1"
+              >
+                <span>{item.label}</span>
+                {item.hasChevron && <ChevronDown className="w-4 h-4 opacity-70" />}
               </div>
             ))}
-            <div className="pt-3">
-              <a
-                href="#admissions"
-                onClick={() => setMobileOpen(false)}
-                className="flex items-center justify-center gap-2 w-full bg-[#F28C28] text-white font-semibold py-3 rounded-full"
-              >
-                Admissions 2027–28
-                <ArrowUpRight className="w-4 h-4" />
-              </a>
-            </div>
           </div>
         )}
       </nav>
