@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, Award, MapPin, Sparkles, X, Send, CheckCircle2 } from 'lucide-react';
-import heroCampusImg from '../assets/hero-campus.webp';
+import heroVideo from '../../img/🏫 24 Years of Excellence in Education! 🌟For over 24 years, Vani Vidyalaya has been nurturing you.mp4';
 import { PROGRAMS } from '../data/schoolData';
 
 export default function Hero() {
@@ -42,11 +42,14 @@ export default function Hero() {
       id="hero"
       className="relative min-h-screen pt-52 pb-24 lg:pt-60 lg:pb-28 flex items-center overflow-hidden bg-[#171717]"
     >
-      {/* Full-Screen Fixed Campus Background */}
-      <img
-        src={heroCampusImg}
-        alt="Vani Vidyalaya Campus"
-        className="absolute inset-0 w-full h-full object-cover object-center"
+      {/* Full-Screen Auto-Playing Muted Video Background */}
+      <video
+        src={heroVideo}
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
       />
 
       {/* Balanced Dark Editorial Scrim */}
