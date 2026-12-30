@@ -72,7 +72,7 @@ export default function Hero() {
             </h1>
 
             <p className="hero-stagger text-base sm:text-lg text-white/85 leading-relaxed mb-8 max-w-xl">
-              Over 24 years of academic distinction, values-driven education, and
+              Over 25 years of academic distinction, values-driven education, and
               holistic development in K.K. Nagar, Chennai—under the Meenakshi Group
               of Institutions.
             </p>

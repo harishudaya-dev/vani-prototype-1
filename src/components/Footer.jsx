@@ -86,15 +86,17 @@ export default function Footer() {
               Quick Links
             </h4>
             <ul className="space-y-2.5 text-sm text-white/65">
-              {NAV_ITEMS.map((item) => (
-                <li key={item.label}>
-                  <a
-                    href={item.href}
-                    className="hover:text-[#F28C28] transition-colors"
-                  >
-                    {item.label}
-                  </a>
-                </li>
+              {[
+                'Home',
+                'About Us',
+                'Academics',
+                'Blog',
+                'Admission',
+                'Grievance',
+                'Clobas',
+                'Mandatory Disclosure',
+              ].map((label) => (
+                <li key={label}>{label}</li>
               ))}
             </ul>
           </div>
