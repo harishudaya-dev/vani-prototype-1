@@ -8,6 +8,7 @@ import Hero from './components/Hero';
 import Highlights from './components/Highlights';
 import StudentLife from './components/StudentLife';
 import Programs from './components/Programs';
+import SilverJubilee from './components/SilverJubilee';
 import Visionaries from './components/Visionaries';
 import CampusLife from './components/CampusLife';
 import Testimonials from './components/Testimonials';
@@ -164,6 +165,7 @@ export default function App() {
         <Highlights />
         <StudentLife />
         <Programs />
+        <SilverJubilee />
         <Visionaries />
         <CampusLife />
         <Testimonials />

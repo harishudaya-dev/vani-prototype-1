@@ -24,7 +24,7 @@ export default function Header() {
       >
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-1">
           <a
-            href="tel:+914423661117"
+            href="tel:+919445504543"
             className="flex items-center gap-1.5 hover:text-[#D97719] font-semibold transition-colors"
           >
             <Phone className="w-3.5 h-3.5 text-[#F28C28]" />

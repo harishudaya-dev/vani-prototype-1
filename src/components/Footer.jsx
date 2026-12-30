@@ -1,5 +1,6 @@
 import React from 'react';
 import { BRAND, NAV_ITEMS } from '../data/schoolData';
+import footerLogo from '../assets/footer-logo.webp';
 
 export default function Footer() {
   return (
@@ -8,14 +9,16 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <img
-              src={BRAND.logoWhite}
-              alt={BRAND.name}
-              className="h-12 w-auto object-contain mb-5"
-            />
+            <div className="inline-block bg-gradient-to-br from-[#FFF3E6] to-[#FFE5C8] rounded-2xl px-4 py-3 mb-5 border border-[#F28C28]/25">
+              <img
+                src={footerLogo}
+                alt={BRAND.name}
+                className="h-14 sm:h-16 w-auto object-contain"
+              />
+            </div>
             <p className="text-sm text-white/65 leading-relaxed max-w-sm mb-6">
               {BRAND.name} — {BRAND.subtitle}. Empowering students with academic
-              excellence, strong moral values, and holistic life skills for over 24
+              excellence, strong moral values, and holistic life skills for over 25
               years.
             </p>
             <div className="flex items-center gap-3">
@@ -131,9 +134,32 @@ export default function Footer() {
               Contact Info
             </h4>
             <div className="space-y-3 text-sm text-white/65">
-              <p>{BRAND.address}</p>
-              <p className="text-white font-medium">{BRAND.phone}</p>
-              <p>{BRAND.email}</p>
+              <p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=No.12,+Vembuliamman+Koil+St,+K.K+Nagar+West,+Chennai-78"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#F28C28] transition-colors"
+                >
+                  {BRAND.address}
+                </a>
+              </p>
+              <p>
+                <a
+                  href="tel:+919445504543"
+                  className="text-white font-medium hover:text-[#F28C28] transition-colors"
+                >
+                  {BRAND.phone}
+                </a>
+              </p>
+              <p>
+                <a
+                  href={`mailto:${BRAND.email}`}
+                  className="hover:text-[#F28C28] transition-colors"
+                >
+                  {BRAND.email}
+                </a>
+              </p>
             </div>
           </div>
         </div>

@@ -79,9 +79,9 @@ export const BRAND = {
   affiliation: 'Affiliated to CBSE, New Delhi | Affiliation No. 1930186',
   logoMain,
   logoWhite,
-  phone: '+91 44 2366 1117 / +91 94449 23661',
-  email: 'info@vanividyalaya.com',
-  address: 'No. 12, West Mambalam / K.K. Nagar, Chennai – 600078, Tamil Nadu',
+  phone: '+91 9445504543',
+  email: 'admin@vanividyalaya.edu.in',
+  address: 'No.12, Vembuliamman Koil St, K.K Nagar West, Chennai-78.',
   timings: 'Mon – Sat: 8:30 AM – 4:00 PM',
 };
 
@@ -158,7 +158,7 @@ export const HIGHLIGHTS = [
     sub: 'Academic excellence benchmark',
   },
   {
-    value: 24,
+    value: 25,
     suffix: '+',
     label: 'Years of Legacy',
     sub: 'Trusted by generations',

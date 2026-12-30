@@ -4,6 +4,7 @@ import logoAmahss from '../../img/amahss.png';
 import logoMamhss from '../../img/mamhss.png';
 import logoAmaps from '../../img/amaps.png';
 import logoMags from '../../img/mags.png';
+import logoKvvs from '../assets/kvvs-logo.png';
 
 const SISTER_SCHOOLS = [
   {
@@ -25,6 +26,11 @@ const SISTER_SCHOOLS = [
     name: 'Meenakshi Ammal Global School',
     since: 'Since 2010',
     logo: logoMags,
+  },
+  {
+    name: 'Kanchi Vani Vidyalaya',
+    since: 'Since 2014',
+    logo: logoKvvs,
   },
 ];
 
@@ -57,8 +63,8 @@ export default function GroupSchools() {
           <div className="w-px h-8 bg-gradient-to-b from-[#F28C28] to-black/10" />
         </div>
 
-        {/* 4 Sister Schools */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* 5 Sister Schools */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
           {SISTER_SCHOOLS.map((school) => (
             <div
               key={school.name}
